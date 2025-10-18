@@ -1,0 +1,109 @@
+/* Pixel-style theme for Web3 messenger */
+
+.app-container {
+  background-color: #000;
+  color: #00ff99;
+  font-family: "Press Start 2P", monospace;
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  image-rendering: pixelated;
+}
+
+.title {
+  font-size: 2rem;
+  color: #ff66cc;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px #222;
+}
+
+.connect-btn {
+  background-color: #ff3399;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.connect-btn:hover {
+  background-color: #ff66cc;
+}
+
+.account-text {
+  font-size: 0.75rem;
+  color: #bbb;
+  margin-bottom: 1rem;
+}
+
+.message-box {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  background: #000;
+  color: #00ff99;
+  border: 2px solid #00ff99;
+  border-radius: 8px;
+  padding: 0.5rem;
+  resize: none;
+  margin-bottom: 0.75rem;
+  font-family: inherit;
+}
+
+.send-btn {
+  background-color: #00cc66;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  font-family: inherit;
+  margin-bottom: 1rem;
+}
+
+.send-btn:hover {
+  background-color: #00ff99;
+}
+
+.error {
+  color: #ff5555;
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.messages {
+  border-top: 2px solid #00ff99;
+  padding-top: 1rem;
+  width: 100%;
+  text-align: left;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #ff66cc;
+  margin-bottom: 1rem;
+}
+
+.no-msg {
+  color: #666;
+  font-size: 0.75rem;
+}
+
+.message {
+  border-bottom: 1px solid #003300;
+  padding: 0.5rem 0;
+  font-size: 0.75rem;
+}
+
+.msg-index {
+  color: #00ffcc;
+}

@@ -1,0 +1,26 @@
+/* Import retro pixel font */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Press Start 2P', monospace;
+  background-color: #1a1a1a;
+  color: #00ffea;
+  image-rendering: pixelated;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Center the root container */
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
